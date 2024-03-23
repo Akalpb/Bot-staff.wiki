@@ -1,0 +1,1 @@
+Le Bot staff est un bot conçu pour aider le personnel des serveurs à gérer les membres et à maintenir un environnement harmonieux. Doté d'une gamme de commandes utiles, il permet de modérer les utilisateurs, de gérer les sanctions et d'assurer la sécurité du serveur.
